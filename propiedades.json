@@ -8,62 +8,9 @@
   "link": "https://propiedades.adinco.net/aviso/local-alquiler-belgrano-belgrano-capital-federal--6532842",
   "precio": 2500000,
   "lat": -34.558618,
-  "lng": -58.45588
- },
- {
-  "operacion": "alquiler",
-  "tipo": "Departamento",
-  "direccion": "Av. Olazábal 3082",
-  "barrio": "Belgrano",
-  "detalle": "1 dorm., 36 m²",
-  "link": "https://propiedades.adinco.net/aviso/departamento-alquiler-belgrano-belgrano-capital-federal-1dorm-1bano--6548778",
-  "dorm": 1,
-  "precio": 650000,
-  "lat": -34.564109,
-  "lng": -58.464732,
-  "banos": 1,
-  "disponibilidad": "Disponible para ingreso inmediato"
- },
- {
-  "operacion": "alquiler",
-  "tipo": "Departamento",
-  "direccion": "Quesada 2118, 2°",
-  "barrio": "Belgrano",
-  "detalle": "2 dorm., 56 m²",
-  "link": "https://propiedades.adinco.net/aviso/departamento-alquiler-belgrano-belgrano-capital-federal-2dorm-1bano--6548746",
-  "dorm": 2,
-  "precio": 1050000,
-  "lat": -34.55297,
-  "lng": -58.460496,
-  "banos": 1,
-  "disponibilidad": "Disponible para ingreso inmediato"
- },
- {
-  "operacion": "alquiler",
-  "tipo": "Departamento",
-  "direccion": "Celestino Vidal 2580",
-  "barrio": "Belgrano",
-  "detalle": "3 dorm., 80 m²",
-  "link": "https://propiedades.adinco.net/aviso/departamento-alquiler-belgrano-belgrano-capital-federal-3dorm-3banos--6543443",
-  "dorm": 3,
-  "precio": 1500000,
-  "lat": -34.559972,
-  "lng": -58.464254,
-  "banos": 3,
-  "disponibilidad": "Se estima disponible a partir de diciembre"
- },
- {
-  "operacion": "alquiler",
-  "tipo": "Departamento",
-  "direccion": "Virrey Loreto 2443",
-  "barrio": "Belgrano",
-  "detalle": "1 dorm., 45 m²",
-  "link": "https://propiedades.adinco.net/aviso/departamento-alquiler-belgrano-belgrano-capital-federal-1dorm-1bano--6531904",
-  "dorm": 1,
-  "precio": 750000,
-  "lat": -34.567887,
-  "lng": -58.450578,
-  "banos": 1,
-  "disponibilidad": "Disponible para ingreso inmediato"
+  "lng": -58.45588,
+  "moneda": "ARS",
+  "expensas": 100000,
+  "antiguedad": "A estrenar"
  }
 ]
