@@ -1,16 +1,17 @@
 [
- {
-  "operacion": "alquiler",
-  "tipo": "Local",
-  "direccion": "Av. Olazábal 2125",
-  "barrio": "Belgrano",
-  "detalle": "55 m²",
-  "link": "https://propiedades.adinco.net/aviso/local-alquiler-belgrano-belgrano-capital-federal--6532842",
-  "precio": 2500000,
-  "lat": -34.558618,
-  "lng": -58.45588,
-  "moneda": "ARS",
-  "expensas": 100000,
-  "antiguedad": "A estrenar"
- }
+  {
+    "operacion": "alquiler",
+    "tipo": "Local",
+    "direccion": "Av. Olazábal 2125",
+    "barrio": "Belgrano",
+    "detalle": "55 m²",
+    "link": "https://propiedades.adinco.net/aviso/local-alquiler-belgrano-belgrano-capital-federal--6532842",
+    "precio": 2500000,
+    "lat": -34.558618,
+    "lng": -58.45588,
+    "moneda": "ARS",
+    "expensas": 100000,
+    "antiguedad": "A estrenar",
+    "foto": "2482356_p/6aae92d2d19ec.jpg"
+  }
 ]
