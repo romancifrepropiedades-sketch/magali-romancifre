@@ -795,19 +795,19 @@ button.fab{border:0; font:inherit; font-weight:700; cursor:pointer}
         <p class="sub">Elegí una opción. Todo en un solo lugar, sin vueltas.</p>
       </div>
       <div class="tiles">
-        <a class="tile" href="https://www.argenprop.com/inmobiliarias/roman-cifre-propiedades/inmuebles/alquiler" target="_blank" rel="noopener">
+        <a class="tile" href="https://romancifre.com.ar/propiedades/?op=alquiler" target="_top">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l6-4 6 4v12"/><path d="M15 21V12l6 3v6"/><path d="M7 21v-4h4v4M7 11h4"/></svg></span>
           <h3>Propiedades en alquiler</h3>
           <p>Departamentos y casas disponibles. Filtrá por zona, ambientes y precio.</p>
           <span class="go">Ver propiedades →</span>
         </a>
-        <a class="tile" href="https://www.argenprop.com/inmobiliarias/roman-cifre-propiedades/locales/alquiler" target="_blank" rel="noopener">
+        <a class="tile" href="https://romancifre.com.ar/propiedades/?op=alquiler&tipos=Local" target="_top">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v9h14v-9M10 21v-5h4v5"/></svg></span>
           <h3>Locales en alquiler</h3>
           <p>Espacios comerciales para tu negocio, en ubicaciones estratégicas.</p>
           <span class="go">Ver locales →</span>
         </a>
-        <a class="tile" href="https://romancifre.com.ar/propiedades/?op=venta" target="_blank" rel="noopener">
+        <a class="tile" href="https://romancifre.com.ar/propiedades/?op=venta" target="_top">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></span>
           <h3>Propiedades en venta</h3>
           <p>Casas, departamentos, PH y locales a la venta. Con mapa, fotos y filtros.</p>
@@ -826,6 +826,7 @@ button.fab{border:0; font:inherit; font-weight:700; cursor:pointer}
           <span class="go">Solicitar tasación →</span>
         </a>
       </div>
+      <p class="sub" style="margin:18px 0 0;text-align:center">También publicamos en <a href="https://www.argenprop.com/inmobiliarias/roman-cifre-propiedades/inmuebles/alquiler" target="_blank" rel="noopener">Argenprop</a>.</p>
     </div>
   </section>
 
@@ -2368,7 +2369,7 @@ button.fab{border:0; font:inherit; font-weight:700; cursor:pointer}
     }
     function respPropiedades(){
       return cargarPropiedades().then(function(l){
-        if (!l || !l.length) return [{p: 'Podés ver las propiedades disponibles en el mapa de <a href="#visita">Coordiná tu visita</a>, o en el <a href="https://www.argenprop.com/inmobiliarias/roman-cifre-propiedades/inmuebles/alquiler" target="_blank" rel="noopener">listado de Argenprop</a>.'}];
+        if (!l || !l.length) return [{p: 'Podés ver las propiedades disponibles en el mapa de <a href="#visita">Coordiná tu visita</a>, o en el <a href="https://romancifre.com.ar/propiedades/?op=alquiler" target="_top">catálogo de propiedades en alquiler</a>.'}];
         var items = l.map(function(x){
           var det = [x.detalle || x.m2, x.precio ? precioTxt(x) + (esAlq(x) && x.expensas && typeof x.expensas === 'number' ? ' (expensas: $ ' + Number(x.expensas).toLocaleString('es-AR') + ')' : '') : ''].filter(Boolean).join(' · ');
           return '<strong>' + esc(x.tipo) + ' · ' + esc(x.direccion) + '</strong>' + '<br>' + (esAlq(x) ? 'En alquiler' : 'En venta') + (det ? '<br>' + esc(det) : '') + (x.link ? '<br><a href="' + esc(x.link) + '" target="_blank" rel="noopener">Ver publicación</a>' : '');
